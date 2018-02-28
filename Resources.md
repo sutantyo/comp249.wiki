@@ -4,11 +4,13 @@
 
 - http://codingbat.com/python
 
-### Coding for web:
-- https://www.lynda.com/HTML-tutorials/Welcome/182177/370804-4.html
-
 ### Web design
 
+## html5:
+- video course on html5: https://www.lynda.com/HTML-tutorials/Welcome/182177/370804-4.html
+- html5 reference: https://www.w3.org/TR/html52/
+
+## others:
 - useful site for standard colours: https://htmlcolorcodes.com/color-names/
 - nice collection of css layouts for inspiration: http://www.csszengarden.com/
 
