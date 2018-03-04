@@ -1,6 +1,6 @@
 **Checkpoint: contribution to shared timeline**
 
-##Task 1: Web Page Design
+## Task 1: Web Page Design
 
 **Bad points:**
 <!--- --->
