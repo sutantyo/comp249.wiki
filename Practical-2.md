@@ -8,6 +8,16 @@ print("hello world")
 ```
 (Yep, python is boring compared to Java ...). A module is just a file containing Python statements and definitions. You can right click and run the above python program, but I suggest you also try importing. 
 
+### list, dict, and tuple
+
+Make sure you understand the difference between these three. `list` is basically an array (if you are used to Java), whereas `dict` is a map (which is probably new to you if you have only done 125). `dict` is going to be very important because we are going to use it a lot in web development. If you have heard of JSON, you probably know why.
+
+The main reason to use `tuple` is that it is immutable. You should see why this is useful in the near future (hopefully). Note that string is also immutable. 
+
+The coolest feature about python is that you can do slices easily using the ':' operator. 
+
+References here: https://docs.python.org/3/tutorial/datastructures.html
+
 ### import
 
 When you import a module python is going to check for that file in any folders inside `sys.path` (you can type `sys.path` to see what this is). If you put your files in a different folder, for now you can use
@@ -39,7 +49,7 @@ are there to ensure that those `print()` lines are only executed when someone ca
 
 Please don't forget to watch the videos on Python, and also to practice your coding on www.codingbat.com/python (or any other site you find useful). 
 
-The official tutorial for Python 3 can be found here: https://docs.python.org/3/tutorial/, but it is very long and quite advanced. If you want to give it a go, I would say focus on Chapter 4 and 5.
+The official tutorial for Python 3 can be found here: https://docs.python.org/3/tutorial/, but it is very long and quite advanced. If you want to give it a go, maybe you can focus on Chapter 4 and 5 (and not that much further). Prioritise the videos from Steve and Diego.
 
 ### Built-in functions
 
