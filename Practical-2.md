@@ -53,8 +53,11 @@ dict(), tuple(), list()
 ```
 See the list here https://docs.python.org/3/library/functions.html for more information.
 
+### doctest
 
+The `doctest` challenge is actually not very hard. You simply need to adapt what Steve has given to you in `underage.py`. Please see his video on testing. You can find more information here: https://docs.python.org/3/library/doctest.html
 
 
 ## Task 2
 
+You should be able to follow http://pwp.stevecassidy.net/bottle/python-webapps.html for this exercise, or the video at https://www.youtube.com/watch?v=HjfT58pdsMo
