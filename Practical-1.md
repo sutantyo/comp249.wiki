@@ -1,6 +1,6 @@
 **Checkpoint: contribution to shared timeline**
 
-## Task 1: Web Page Design
+##Task 1: Web Page Design
 
 **Bad points:**
 <!--- --->
@@ -35,7 +35,7 @@ Demonstrations:
 - http://davidguttman.github.io/react-pivot/
 - http://react-mega-man-robot-masters.herokuapp.com/ (may take a while to load since it is on heroku)
 
-## Task 2: 
+##Task 2: 
 
 Create a google sheet (only one is needed per team), and then share it. You should get a link similar to this one:
 
@@ -44,7 +44,7 @@ https://docs.google.com/spreadsheets/d/13ah9vGCjvwVBv19lz75YDn5uJcxFYcmAtMPqkBk0
 <!--- https://docs.google.com/spreadsheets/d/1FohWsxPJcjo-gw9xAb4m7kvPQ0YnVBpDaoLBn95FVVc/edit?usp=sharing --->
 You then need to use this in your html.
 
-## Task 3:
+##Task 3:
 
 If you are keen, and you haven't done this sort of stuff before, you can easily host your page online using github. It means that you have to install git (comes preinstalled if you use a Mac), but this is something you will do anyway one day.
 
@@ -60,14 +60,14 @@ I think this is the fastest free method to push a single static html page online
 8. `git push origin master`
 9. go to username.github.io
 
-## Extras:
+##Extras:
 
 1. Get started on PyCharm and bottle.py (http://bottlepy.org/bottle.py)
 2. http://codingbat.com/python
 3. HTML5 course on Lynda: https://www.lynda.com/HTML-tutorials/Welcome/182177/370804-4.html
 4. https://hackernoon.com/how-it-feels-to-learn-javascript-in-2016-d3a717dd577f
 
-## Resources:
+##Resources:
 
 For webpage design: 
 - https://htmlcolorcodes.com/color-names/
