@@ -60,4 +60,10 @@ The `doctest` challenge is actually not very hard. You simply need to adapt what
 
 ## Task 2
 
-You should be able to follow http://pwp.stevecassidy.net/bottle/python-webapps.html for this exercise, or the video at https://www.youtube.com/watch?v=HjfT58pdsMo
+For this exercise, you need to read up on:
+
+ - http://pwp.stevecassidy.net/bottle/python-webapps.html 
+ - http://pwp.stevecassidy.net/bottle/templating.html
+or the video at https://www.youtube.com/watch?v=HjfT58pdsMo
+
+Make sure you install the bottle package: go to Preferences -> Project: <projectname> -> Project Interpreter, then add bottle (click on the + button).
