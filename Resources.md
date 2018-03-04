@@ -2,7 +2,8 @@
 
 ## Python
 
-- http://codingbat.com/python
+- Python tutorial: https://docs.python.org/3/tutorial/
+- Python practice: http://codingbat.com/python
 
 ## Web design
 
