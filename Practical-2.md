@@ -8,7 +8,9 @@ print("hello world")
 ```
 (Yep, python is boring compared to Java ...). A module is just a file containing Python statements and definitions. You can right click and run the above python program, but I suggest you also try importing. 
 
-**Note on import**: when you import a module python is going to check for that file in any folders inside `sys.path` (you can type `sys.path` to see what this is). If you put your files in a different folder, for now you can use
+### `import` 
+
+When you import a module python is going to check for that file in any folders inside `sys.path` (you can type `sys.path` to see what this is). If you put your files in a different folder, for now you can use
 ```
 import foldername.filename
 ```
@@ -21,10 +23,25 @@ which of course is tedious, so you can instead use
 import foldername.filename as somename
 ```
 
+Notice that if you make changes to the code and call import again, it will not reload your code. You need to rerun the console (ctrl+F5 or click on the rerun button). Alternatively, you can use the `imp` package:
+```
+import imp
+imp.reload(somename)
+```
 
-Please don't forget to watch the videos on Python, and also to practice your coding on www.codingbat.com/python (or any other site you find useful). The official tutorial for Python 3 can be found here: https://docs.python.org/3/tutorial/, but it is very long and quite advanced. If you want to give it a go, I would say focus on Chapter 4 and 5.
+Finally, the final lines in `underage.py`
+```
+if __name__ == "__main__":
+    print("Output of countUnderage([7,12,34]):")
+    print(countUnderage([7,12,34]))
+```
+are there to ensure that those `print()` lines are only executed when someone calls the script from the terminal. I will explain this in class if anyone is interested.
 
-**Built-in functions**
+Please don't forget to watch the videos on Python, and also to practice your coding on www.codingbat.com/python (or any other site you find useful). 
+
+The official tutorial for Python 3 can be found here: https://docs.python.org/3/tutorial/, but it is very long and quite advanced. If you want to give it a go, I would say focus on Chapter 4 and 5.
+
+### Built-in functions
 
 Python has a list of built-in functions that you can use. Some of the more useful ones are:
 ```
