@@ -8,7 +8,7 @@ print("hello world")
 ```
 (Yep, python is boring compared to Java ...). A module is just a file containing Python statements and definitions. You can right click and run the above python program, but I suggest you also try importing. 
 
-### `import` 
+### import
 
 When you import a module python is going to check for that file in any folders inside `sys.path` (you can type `sys.path` to see what this is). If you put your files in a different folder, for now you can use
 ```
