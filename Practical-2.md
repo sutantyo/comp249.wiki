@@ -45,11 +45,11 @@ The official tutorial for Python 3 can be found here: https://docs.python.org/3/
 
 Python has a list of built-in functions that you can use. Some of the more useful ones are:
 ```
-print(), len(), max(), min(), pow(), sorted(), range(), int(), str(), type()
+print(), len(), max(), min(), pow(), sorted(), range(), type()
 ```
 and of course the constructor for the built-in types:
 ```
-dict(), tuple(), list()
+dict(), tuple(), list(), int(), str()
 ```
 See the list here https://docs.python.org/3/library/functions.html for more information.
 
