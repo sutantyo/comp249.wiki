@@ -56,4 +56,6 @@ questions. Here is a tutorial if oyu need one: http://www.pythonforbeginners.com
 
 ## CSS 
 
+Steve's notes on CSS here: http://pwp.stevecassidy.net/web/intro-css.html
+
 If you are keen, you can read up on what SASS is. It's basically a preprocessor for CSS. I couldn't get it to work with PyCharm. 
