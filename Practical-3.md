@@ -1,4 +1,4 @@
-** checkpoint: complete the html page containing the nav bar (with some css) **
+**checkpoint: complete the html page containing the nav bar (with some css)**
 
 For this checkpoint, I recommend that you have a webserver running and serve the static html (e.g. your assignment 1) from it.
 
