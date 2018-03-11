@@ -30,7 +30,7 @@ Please note that we will be moving on to Javascript just before the break, so so
 
 Steve put up a set of exercises (practice.py) for you to play with today. **Even if you are already comfortable with Python, complete it anyway.** It should take less than 5 minutes.
 
-## List comprehension
+## List comprehension (optional)
 
 If you are already comfortable with Python, but not an expert yet, you might want to check out list comprehension. The idea is to create a list based on some conditions. 
 
@@ -68,7 +68,7 @@ def stylesheets(filename):
     return static_file(filename,root='assets/css/')
 ```
 
-## CSS and SASS
+## CSS and SASS (optional)
 
 Steve's notes on CSS here: http://pwp.stevecassidy.net/web/intro-css.html
 
