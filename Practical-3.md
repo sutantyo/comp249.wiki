@@ -54,6 +54,20 @@ ss = [(1,2,3),(1,2,3)]
 Play around with this, and see if you can use list comprehension instead of for loop in some of the previous
 questions. Here is a tutorial if oyu need one: http://www.pythonforbeginners.com/basics/list-comprehensions-in-python.
 
+## Bottle
+
+Make sure you know how routing works: https://bottlepy.org/docs/dev/routing.html. If you haven't done this last week, then you should try it today. 
+
+For serving static files like css, you need to do something a little different: https://bottlepy.org/docs/dev/tutorial.html#tutorial-static-files
+
+My route looks like this (will discuss in class):
+
+```
+@get('/css/<filename:re:.*\.css>')
+def stylesheets(filename):
+    return static_file(filename,root='assets/css/')
+```
+
 ## CSS 
 
 Steve's notes on CSS here: http://pwp.stevecassidy.net/web/intro-css.html
