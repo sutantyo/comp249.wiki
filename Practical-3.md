@@ -52,7 +52,7 @@ ss = [(1,2,3),(1,2,3)]
 ```
 
 Play around with this, and see if you can use list comprehension instead of for loop in some of the previous
-questions
+questions. Here is a tutorial if oyu need one: http://www.pythonforbeginners.com/basics/list-comprehensions-in-python.
 
 ## CSS 
 
