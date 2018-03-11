@@ -2,7 +2,7 @@
 
 For this checkpoint, I recommend that you have a webserver running and serve the static html (e.g. your assignment 1) from it.
 
-## Discussion:
+## Discussion
 
 In groups of two or three, share your thoughts on what the right thing to do is with web content. Is it OK to use someone else's images in your web design? What if it's just for a COMP249 assignment? What about copying the design of another website - using their HTML structure and CSS stylesheet as a starting point for your design? How would you feel if someone else copied your design? 
 
@@ -22,7 +22,7 @@ For CSS:
 
 - https://css-tricks.com/
 
-## Python:
+## Python
 
 A few students were still struggling with Python, and if you do, I seriously hope that you spend some time practising. I noticed that the problem is not with Python syntax itself, but it is with general programming (Comp125 stuffs), so please practice writing codes at your own time. Once again I recommend http://codingbat.com/python. If you can finish all the questions there, you should be good for Comp249. 
 
@@ -30,7 +30,7 @@ Please note that we will be moving on to Javascript just before the break, so so
 
 Steve put up a set of exercises (practice.py) for you to play with today. **Even if you are already comfortable with Python, complete it anyway.** It should take less than 5 minutes.
 
-## List comprehension:
+## List comprehension
 
 If you are already comfortable with Python, but not an expert yet, you might want to check out list comprehension. The idea is to create a list based on some conditions. 
 
@@ -68,7 +68,7 @@ def stylesheets(filename):
     return static_file(filename,root='assets/css/')
 ```
 
-## CSS 
+## CSS and SASS
 
 Steve's notes on CSS here: http://pwp.stevecassidy.net/web/intro-css.html
 
