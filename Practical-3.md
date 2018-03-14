@@ -21,6 +21,7 @@ Don't use these for your assignment ... but you can probably copy the techniques
 For CSS:
 
 - https://css-tricks.com/
+- (if you think you know CSS ...**NOT FOR 249**): https://code.tutsplus.com/tutorials/the-30-css-selectors-you-must-memorize--net-16048
 
 ## Python
 
