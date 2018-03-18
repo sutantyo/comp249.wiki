@@ -61,10 +61,12 @@ The final task is quite a big jump, but I since ISYS114 is a pre-requisite for t
 I am under the impression that you do not need to do much SQL in 249, so at least for now you should be good with just the following keywords:
 
 - SELECT
+- WHERE
 - ORDER BY
 - INSERT
 - UPDATE
 - DELETE
+- ... and maybe some built-in functions (AVG, MAX, MIN, COUNT)
 
 Readings: 
 
