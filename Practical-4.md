@@ -1,10 +1,10 @@
-** checkpoint: implement forms to compute BMI **
+**checkpoint: implement forms to compute BMI**
 
 You should be able to show me a working webserver by now and so you need to add a route that can handle form processing. Read more about forms below.
 
 ## URLs and HTTP
 
-** Question 1 **
+**Question 1**
 
 The anatomy of a URL request:
 
@@ -16,11 +16,11 @@ The anatomy of a URL request:
 
 By now you should also have the ability to capture all of the above information using your Bottle routes. We have done (3) in Week 2, and this week you should be able to implement (4) with your forms. I recommend that you practice this just to make sure that you can do it.
 
-** Question 2 **
+**Question 2**
 
 Can you spot the three different URLs? If the host information is missing, which host would you be using?
 
-** Question 3 **
+**Question 3**
 
 To see the GET headers, you can use Live HTTP headers extension (google it for Firefox or Chrome). If you want to stay sane, I recommend closing all other tabs (especially YouTube or Facebook) and set Settings to accept only Document. Formatted option is nice as well. 
 
