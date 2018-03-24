@@ -85,3 +85,12 @@ def main():
     data = model.list_enrolments(db)
 ```
 
+Finally, we need to insert elements in the database, using the `add_enrolment` function. You should give a POST handler on `/units`, which then redirects to `/` (`bottle.redirect`). 
+
+In your html, make sure all the checkboxes have the same name, e.g. I called mine 'unit', and then use the following code:
+```
+for unit in bottle.request.forms.getall('unit'):
+    model.add_enrolment(db,name,unit)
+```
+
+Experiment around with forms.getall to see what it actually does.
