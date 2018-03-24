@@ -24,12 +24,29 @@ From [rails](https://betterexplained.com/articles/intermediate-rails-understandi
 
 ![MVC Rails](https://betterexplained.com/wp-content/uploads/rails/mvc-rails.png)
 
-By the way, that last one is often referred to as Model-View-Presenter (MVP) pattern instead.
+By the way, that last one is often referred to as Model-View-Presenter (MVP) pattern.
 
-However, the important thing here is that you partition your application into separate modules with their own responsibilities, and in Bottle this is:
+I personally think there is no one definition of MVC, and there's no point being terse about it anyway. The important thing here is that you should partition your application into separate modules and that each module should have their own responsibility. In Bottle, this is:
 
 1. View: the html templates (your .tpl files)
 2. Model: the python file that talks to the database (model.py)
 3. Controller: your route handler (main.py)
 
-Your Controller should talk to both the View and the Model. 
+Your main task today is to create a controller that will get data from model.py and then pass it to the templates that it serves. 
+
+### The View
+
+You should start by making the view. I will leave this up to you, but the important elements are:
+
+1. A text box for name
+2. A list of checkboxes for the unit names
+3. A list of items in the database (you might not be able to do this yet)
+
+### The Model
+
+You need to fill up model.py. Refer to my notes last week for more information on databases.
+
+### The Controller
+
+The View and the Model are two things that you have done in previous weeks, so they should be straightforward.
+The Controller however is something completely new, and while you do not need to show me your controller, **you should really write one today!**
