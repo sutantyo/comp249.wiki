@@ -76,6 +76,26 @@ Readings:
 
 **Note** if you are using the ? template to insert just one value into the SQL string, you still need to put it inside a tuple, and the way to do this is to write `(item, )` (don't forget that comma). 
 
-Maybe the hardest concept is what a **cursor** is. It basically is your interface to talk to the SQL server. The closest thing I can imagine is if you think of a set of rows as a Java ArrayList, and then your cursor is simply an iterator. Anyway, you don't really need to understand how it works.
+Maybe the hardest concept is what a **cursor** is. It basically is your interface to talk to the SQL server. The closest thing I can imagine is if you think of a set of rows as a Java ArrayList, and then your cursor is simply an iterator. Anyway, you don't really need to understand why it works. Just understand how it works.
+
+The functions in the database.py have one input parameter; the connection to the database. Notice that to connect to the database, we use
+```
+import sqlite3
+
+db = sqlite3.connect('database.name')
+```
+and the `db` object is what we pass to individual functions.
+
+In each function, the structure is the same:
+
+1. Write an sql statement:
+```
+sql = "INSERT INTO table_name VALUES(?,?)"
+```
+2. Create a cursor:
+```
+cursor = db.cursor()
+```
+
 
 
