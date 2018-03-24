@@ -42,11 +42,46 @@ You should start by making the view. I will leave this up to you, but the import
 2. A list of checkboxes for the unit names
 3. A list of items in the database (you might not be able to do this yet)
 
+Video link: https://www.youtube.com/watch?v=Y-BGPjch7c4&feature=youtu.be - but I think you mostly know what to do, so you can just skim it.
+
 ### The Model
 
 You need to fill up model.py. Refer to [[my notes last week | Practical 4#python-and-sqlite]] for more information on databases. It would even be better if you finish up database.py from last week for extra practice. 
+
+Video link: https://www.youtube.com/watch?v=PCgP_i8Bvgs&feature=youtu.be - but again, I think it's faster to just jump straight to the exercise last week and this week. The notes I wrote should be enough. Once you know what's going on, you can reinforce your knowledge further by watching the video.
+
 
 ### The Controller
 
 The View and the Model are two things that you have done in previous weeks, so they should be straightforward.
 The Controller however is something completely new, and while you do not need to show me your controller, **you should really write one today!**
+
+The main new thing here is that you need to connect to the model (i.e. the database), so in model.py you need to add a method to connect to the database (and return the connection):
+```
+def connect():
+    db = sqlite3.connect(DATABASE_NAME)
+    return db
+```
+By the way, I had some problems running the database due to my folder structure. When you run model.py, it should create the database comp249.db. Alternatively, you can do this from console, for example, I put all my files in the week5 directory, so here is what I did:
+```
+>>> import os
+>>> os.chdir("week5")
+>>> db = sqlite3.connect("comp249.db")
+```
+I then created the tables:
+```
+>>> import week5.model as model
+>>> model.create_tables(db)
+```
+You can also insert some values in the database from console for the next part. Of course if you want to recreate the database every time, then you can just call `create_tables` from `main.py`. 
+
+Anyway, hopefully this now works from main.py:
+```
+import model
+
+@app.route('/')
+def main():
+    db = model.connect()
+    data = model.list_enrolments(db)
+```
+
