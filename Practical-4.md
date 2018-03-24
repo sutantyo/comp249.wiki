@@ -86,7 +86,7 @@ db = sqlite3.connect('database.name')
 ```
 and the `db` object is what we pass to individual functions.
 
-In each function, the structure is the same:
+Then in each function, the structure is the same:
 
 1. Write an sql statement:
 ```
@@ -95,6 +95,18 @@ sql = "INSERT INTO table_name VALUES(?,?)"
 2. Create a cursor:
 ```
 cursor = db.cursor()
+```
+3. Execute the script (note that value1 and value2 will be substituted into the two ? placeholder above)
+```
+cursor.execute(sql,(value1,value2)) 
+```
+or for multiple statements:
+```
+cursor.executescript(sql)
+```
+4. Commit the database
+```
+db.commit()
 ```
 
 
