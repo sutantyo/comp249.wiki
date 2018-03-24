@@ -44,7 +44,7 @@ You should start by making the view. I will leave this up to you, but the import
 
 ### The Model
 
-You need to fill up model.py. Refer to my notes last week for more information on databases.
+You need to fill up model.py. Refer to my [notes last week][Practical 5] for more information on databases. It would even be better if you finish up database.py from last week for extra practice. 
 
 ### The Controller
 
