@@ -65,6 +65,7 @@ def connect():
 By the way, I had some problems running the database due to my folder structure. When you run model.py, it should create the database comp249.db. Alternatively, you can do this from console, for example, I put all my files in the week5 directory, so here is what I did:
 ```
 >>> import os
+>>> import sqlite
 >>> os.chdir("week5")
 >>> db = sqlite3.connect("comp249.db")
 ```
@@ -85,7 +86,17 @@ def main():
     data = model.list_enrolments(db)
 ```
 
-Finally, we need to insert elements in the database, using the `add_enrolment` function. You should give a POST handler on `/units`, which then redirects to `/` (`bottle.redirect`). 
+**Alternatively,** I thought of this method during the class: 
+Create a route that handles database the table drop / creation:
+```
+@app.route('/create')
+def create():
+    db = model.connect()
+    model.create_tables(db)
+```
+so now every time you head to `/create`, you clear the table and can start over.
+
+Finally once the database is set up, we need to insert elements in the database, using the `add_enrolment` function. You should give a POST handler on `/units`, which then redirects to `/` (`bottle.redirect`). 
 
 In your html, make sure all the checkboxes have the same name, e.g. I called mine 'unit', and then use the following code:
 ```
