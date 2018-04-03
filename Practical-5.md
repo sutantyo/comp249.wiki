@@ -11,7 +11,7 @@ interfaces). Roughly speaking, you divide your code into three parts:
 2. The view (templates, html, how to display the data)
 3. The controller (the code that controls the interaction between model and data)
 
-The problem with defining MVC is that, different frameworks have a slightly different. You are going to 
+The problem with defining MVC is that, different frameworks have a slightly different take on things. You are going to 
 see different definitions, e.g. in a 249 video, I saw the [picture in wikipedia](https://developer.mozilla.org/en-US/Apps/Fundamentals/Modern_web_app_architecture/MVC_architecture):
 
 ![MVC Wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/200px-MVC-Process.svg.png)
@@ -20,13 +20,13 @@ From [Mozilla website](https://developer.mozilla.org/en-US/Apps/Fundamentals/Mod
 
 ![MVC Mozilla](https://mdn.mozillademos.org/files/10097/basic-mvc.png)
 
-From [rails](https://betterexplained.com/articles/intermediate-rails-understanding-models-views-and-controllers/), I see what I am used to:
+From [rails](https://betterexplained.com/articles/intermediate-rails-understanding-models-views-and-controllers/), I saw what I am used to:
 
 ![MVC Rails](https://betterexplained.com/wp-content/uploads/rails/mvc-rails.png)
 
 By the way, that last one is often referred to as Model-View-Presenter (MVP) pattern.
 
-I personally think there is no one definition of MVC, and there's no point being terse about it anyway. The important thing here is that you should partition your application into separate modules and that each module should have their own responsibility. In Bottle, this is:
+I personally think there is no one-definition of MVC, and there's no point being pedantic about it anyway. The important thing here is that you should partition your application into separate modules and that each module should have their own responsibility. In Bottle, this is:
 
 1. View: the html templates (your .tpl files)
 2. Model: the python file that talks to the database (model.py)
