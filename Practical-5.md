@@ -96,7 +96,7 @@ def create():
 ```
 so now every time you head to `/create`, you clear the table and can start over.
 
-Finally once the database is set up, we need to insert elements in the database, using the `add_enrolment` function. You should give a POST handler on `/units`, which then redirects to `/` (`bottle.redirect`). 
+Finally once the database is set up, we need to insert elements in the database, using the `add_enrolment` function. You should give a POST handler on `/units`, which then redirects to `/` (use `bottle.redirect`). 
 
 In your html, make sure all the checkboxes have the same name, e.g. I called mine 'unit', and then use the following code:
 ```
