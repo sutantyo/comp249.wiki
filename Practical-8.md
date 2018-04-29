@@ -140,3 +140,4 @@ NaN
 f()
 NaN
 ```
+More details here: http://2ality.com/2013/05/quirk-parameters.html
