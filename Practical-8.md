@@ -39,11 +39,19 @@ Resources (maybe too advanced for 249):
 * http://exploringjs.com/
 * https://github.com/getify/You-Dont-Know-JS
 
-Steve has covered [DOM structure](https://www.youtube.com/watch?v=z7_fM-CwCtY) (first part of practical) and [JavaScript application structure](https://www.youtube.com/watch?v=R5PTBa9dNbc)
+Steve has covered [DOM structure](https://www.youtube.com/watch?v=z7_fM-CwCtY) (first part of practical) and [JavaScript application structure](https://www.youtube.com/watch?v=R5PTBa9dNbc). The main takeaway from the second video is how to write an anonymous function:
+```
+{function() {
+   /* insert function body here */
+})()
+```
+Using this construct, you won't be polluting the scope (will demonstrate in class).
 
-Javascript quirks:
+##Javascript quirks
 
-Types
+I personally think that it is very useful to outline some of JavaScript quirks when contrasted with other languages, because there are a few things which are so different compared to other languages (Java and Python in particular). 
+
+**Implicit type conversion**
 
 We declare Javascript variables using the keyword `var`, which can hold various types. There are no data types in Javascript, like in Java, so whatever variable you declare can hold various types, and most annoyingly, can CHANGE types. It can be super confusing. 
 
@@ -60,11 +68,41 @@ You can use `typeof()` function to check the type of a variable or values. For e
 > a = 'a'; typeof(a)
 < "string"
 ```
-If you start performing operations
+Now, what happens if you start combining types? Try the following:
+```
+> typeof('a'+1)
+> typeof('a'-2)
+> typeof(1+2)
+> typeof({a:1,b:2})
+> typeof({a:1,b:2}+1)
+```
+Moral of the story, apart from remembering that string+number=string? Not much. However, you could do a mistake such as grabbing an input from the html thinking that it's a number, but it's actually a string, and then performing mathematical operation on it.
 
+**Hoisting**
 
-Hoisting
+What output do you think this code will produce:
+```
+var x = 10;
+
+function f(){
+  console.log(x);
+  var x = 5;
+  console.log(x);
+}
+```
+**No value**
+
+JavaScript has `undefined`, `null`, `NaN` and ``, and these all evaluates to not having a value, e.g. for the if statement
+```
+if (!x)
+  console.log("x has no value")
+```
+if you assign x to one of the above values, then it will print out the statement. However, this works for `false`, `0`, annnnnddddd `-0`!!!
 
 Adding object property at runtime
+
+**!== and ===**
+
+
 
 In languages like 
