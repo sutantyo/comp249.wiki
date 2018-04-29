@@ -1,5 +1,26 @@
 ** WORK IN PROGRESS **
 
+
+**Notes on security**
+
+Covered topics:
+* Target:
+    * server and transport layer security (web server, db, communication channel)
+    * application layer security
+* Attacker motivation
+    * gain access, store things, run things, steal things, break things, show off
+    * use your server as stepping stone to other target (or part of botnet)
+* Port scanning
+* Buffer overflow (bleh!)
+* Cracking password
+    * password file
+* Denial of Service:
+    * crash the server using buffer overflow
+    * flood network using botnet
+* Protecting against server attacks
+* Protecting against transport layer attacks
+* Pineapple (no, not ペンパイナッポーアッポーペン)
+
 Resources:
 
 http://exploringjs.com/
