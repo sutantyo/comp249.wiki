@@ -32,16 +32,14 @@ https://pentesterlab.com/exercises/web_for_pentester/course.
 
 You need to set up a virtual machine using virtualbox, which is not something trivial for a 2nd year computing student, but if you are really keen, you can ask me about it. 
 
-##
+## JavaScript
 
-Resources:
+Resources (maybe too advanced for 249):
 
-http://exploringjs.com/
+* http://exploringjs.com/
+* https://github.com/getify/You-Dont-Know-JS
 
-
-
-Checkpoint:
-
+Steve has covered [DOM structure](https://www.youtube.com/watch?v=z7_fM-CwCtY) (first part of practical) and [JavaScript application structure](https://www.youtube.com/watch?v=R5PTBa9dNbc)
 
 Javascript quirks:
 
