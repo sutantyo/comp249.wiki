@@ -121,9 +121,6 @@ if (!x)
 ```
 if you assign x to one of the above values, then it will print out the statement. However, this works for `false`, `0`, annnnnddddd `-0`!!!
 
-### Adding object property at runtime
-
-I found that Javascript doesn't complain much when you add new properties. 
 
 ### Triple equality
 
