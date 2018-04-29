@@ -124,3 +124,19 @@ if you assign x to one of the above values, then it will print out the statement
 
 ### Triple equality
 
+### Modifying object property
+
+### Parameter passing
+
+JavaScript doesn't really care if you call a function without supplying all the parameters, or if you give it too many parameters.
+```
+function f(a,b){ return a+b }
+f(1,2)
+3
+f(1,2,3,4)
+3
+f(1)
+NaN
+f()
+NaN
+```
