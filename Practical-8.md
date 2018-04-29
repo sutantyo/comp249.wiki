@@ -90,6 +90,26 @@ function f(){
   console.log(x);
 }
 ```
+Want to see something crazier? I'm not sure if this is still called hoisting, but to me it's super similar:
+```
+function f(){
+  var t = 5;
+}
+f()
+t
+```
+You will get x is undefined. Sounds right to me. 
+
+Now do this
+```
+function f(){
+  t = 5;
+}
+f()
+t
+```
+You will get t = 123. Try it. I once wrote a code with this mistake, and it took me days to find this bug.
+
 **No value**
 
 JavaScript has `undefined`, `null`, `NaN` and ``, and these all evaluates to not having a value, e.g. for the if statement
@@ -99,9 +119,11 @@ if (!x)
 ```
 if you assign x to one of the above values, then it will print out the statement. However, this works for `false`, `0`, annnnnddddd `-0`!!!
 
-Adding object property at runtime
+**Adding object property at runtime**
 
-**!== and ===**
+I found that Javascript doesn't complain much when you add new properties. 
+
+**Triple equality**
 
 
 
