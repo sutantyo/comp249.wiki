@@ -1,7 +1,8 @@
-** WORK IN PROGRESS **
+**checkpoint: show me at least one XSS vulnerability**
 
+Chrome has built-in XSS protection, so one of the vulnerability won't work (by the way, I saw two, but there could be more). It seems to work fine on Firefox though. You can disable Chrome's XSS protection by adding the option `--disable-xss-auditor` (add this to the shortcut). 
 
-**Notes on security**
+## Notes on security
 
 Covered topics:
 * Target:
@@ -20,6 +21,12 @@ Covered topics:
 * Protecting against server attacks
 * Protecting against transport layer attacks
 * Pineapple (no, not ペンパイナッポーアッポーペン)
+
+### XSS
+
+If you want to learn a bit more about web security, and this is rather advanced (i.e. not 249!), I recommend the following website: https://pentesterlab.com/exercises/web_for_pentester/course. You need 
+
+##
 
 Resources:
 
