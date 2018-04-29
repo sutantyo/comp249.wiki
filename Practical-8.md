@@ -51,7 +51,7 @@ Using this construct, you won't be polluting the scope (will demonstrate in clas
 
 I personally think that it is very useful to outline some of JavaScript quirks when contrasted with other languages, because there are a few things which are so different compared to other languages (Java and Python in particular). 
 
-# Implicit type conversion
+### Implicit type conversion
 
 We declare Javascript variables using the keyword `var`, which can hold various types. There are no data types in Javascript, like in Java, so whatever variable you declare can hold various types, and most annoyingly, can CHANGE types. It can be super confusing. 
 
@@ -80,7 +80,7 @@ Now, what happens if you start combining types? Try the following:
 ```
 Moral of the story, apart from remembering that string+number=string? Not much. However, you could do a mistake such as grabbing an input from the html thinking that it's a number, but it's actually a string, and then performing mathematical operation on it.
 
-# Hoisting
+### Hoisting
 
 What output do you think this code will produce:
 ```
@@ -112,7 +112,7 @@ t
 ```
 You will get t = 123. Try it. I once wrote a code with this mistake, and it took me days to find this bug.
 
-# No value
+### No value
 
 JavaScript has `undefined`, `null`, `NaN` and ``, and these all evaluates to not having a value, e.g. for the if statement
 ```
@@ -121,9 +121,9 @@ if (!x)
 ```
 if you assign x to one of the above values, then it will print out the statement. However, this works for `false`, `0`, annnnnddddd `-0`!!!
 
-# Adding object property at runtime
+### Adding object property at runtime
 
 I found that Javascript doesn't complain much when you add new properties. 
 
-# Triple equality
+### Triple equality
 
