@@ -20,7 +20,7 @@ Covered topics:
     * flood network using botnet
 * Protecting against server attacks
 * Protecting against transport layer attacks
-* Pineapple (no, not ペンパイナッポーアッポーペン)
+* Pineapple (no, not [ペンパイナッポーアッポーペン](https://www.youtube.com/watch?v=0E00Zuayv9Q))
 
 ### Learning more about (basic) web security
 
