@@ -22,7 +22,7 @@ Covered topics:
 * Protecting against transport layer attacks
 * Pineapple (no, not ペンパイナッポーアッポーペン)
 
-### XSS
+### Learning more about (basic) web security
 
 If you want to learn a bit more about web security, and this is rather advanced (i.e. not 249!), I recommend the following website: 
 
