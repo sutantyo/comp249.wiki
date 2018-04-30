@@ -167,3 +167,6 @@ More details here: http://2ality.com/2013/05/quirk-parameters.html
 
 I don't have time to write this up yet, but you can read it here: http://2ality.com/2013/05/quirk-closures.html
 
+### The value of `this`
+
+You will probably see this (no pun intended) in the future. We'll talk about it when we get there.
