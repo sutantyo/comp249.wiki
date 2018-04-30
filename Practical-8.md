@@ -57,6 +57,11 @@ We declare Javascript variables using the keyword `var`, which can hold various 
 
 These are not examinable as far as I know (I don't think you will be asked to code in the exam), but hopefully you won't get too frustrated when you encounter them later on. 
 
+Here are the main sources:
+
+* https://developer.telerik.com/featured/seven-javascript-quirks-i-wish-id-known-about/
+* http://2ality.com/2013/04/12quirks.html
+
 You can use `typeof()` function to check the type of a variable or values. For example:
 ```
 > typeof(1)
@@ -124,7 +129,23 @@ if you assign x to one of the above values, then it will print out the statement
 
 ### Triple equality
 
+You may be used to equality using `==` (and `!=`) in just about every other language, but JavaScript also has `===` (and `!==`), which in my opinion, you should use. `===` works as `==` does in other languages, whereas `==` is slightly different because it induces type coercion (in layman terms, it converts one of the variables so that both are the same type).
+
+Therefore, you will see things like
+```
+1 == '1'
+0 == false (I guess this is in c as well)
+'' == false
+'' == 0
+'   123 ' = 123
+```
+
 ### Modifying object property
+
+In Java, if you have an object A, with properties x and y, then you access them using A.x and A.y. 
+If you try to access A.z, you will get some sort of error. 
+
+Not so in JavaScript. It will add that property to the object for you, even during run time. 
 
 ### Parameter passing
 
@@ -141,3 +162,8 @@ f()
 NaN
 ```
 More details here: http://2ality.com/2013/05/quirk-parameters.html
+
+### More scope troubles
+
+I don't have time to write this up yet, but you can read it here: http://2ality.com/2013/05/quirk-closures.html
+
