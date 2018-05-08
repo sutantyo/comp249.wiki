@@ -1,4 +1,4 @@
-**checkpoint: show the SQL injection vulnerability and fix it**
+**checkpoint: finish the jQuery exercise**
 
 As in last week, there are two possible injections, and I think they are pretty obvious. The following might be useful: https://www.w3schools.com/sql/sql_like.asp
 
