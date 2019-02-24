@@ -2,7 +2,7 @@
 
 The workshop this week is mostly an introduction to the unit, and I do not expect you to have done any reading at all. Comp249 is mostly a self-study unit: there is only one 1-hour lecture each week because all the lectures are already on youtube, and to get the most out of these workshops, try to go through the lecture videos before each workshop.
 
-The tasks this week requires very little programming, but if you want you can also set up the environment that we are going to be using for the rest of the semester, namely Python3 and PyCharm.
+The tasks this week require very little programming, but if you want you can also set up the environment that we are going to be using for the rest of the semester, namely Python3 and PyCharm.
 
 ## Task 1: Web Page Design
 
