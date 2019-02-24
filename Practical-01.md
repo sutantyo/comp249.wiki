@@ -1,16 +1,20 @@
 **Checkpoint: contribution to shared timeline**
 
+The workshop this week is mostly an introduction to the unit, and I do not expect you to have done any reading at all. Comp249 is mostly a self-study unit: there is only one 1-hour lecture each week because all the lectures are already on youtube, and to get the most out of these workshops, try to go through the lecture videos before each workshop.
+
+The tasks this week requires very little programming, but if you want you can also set up the environment that we are going to be using for the rest of the semester, namely Python3 and PyCharm.
+
 ## Task 1: Web Page Design
 
 **Bad points:**
 <!--- --->
-1. No database used, so data may become inconsistent
-2. No pagination and some pages can be very long
+1. No database used (there is some data replication)
+2. No pagination (some pages can be very long)
 3. No way to sort some of the data
 3. The style needs a lot of work (colour choices, max-width, font, tables)
-4. Front page is not very intuitive 
+4. The front page is not very intuitive 
 5. Each ship name is a gif
-6. Clicking on picture leads to another html page
+6. Clicking on a picture leads to another html page
 7. Lots of broken links (http://irishwrecksonline.net/details/Chirripo150.htm, click on wreck list)
 <!--- --->
 
@@ -35,30 +39,29 @@ Demonstrations:
 - http://davidguttman.github.io/react-pivot/
 - http://react-mega-man-robot-masters.herokuapp.com/ (may take a while to load since it is on heroku)
 
-## Task 2: 
+## Task 2 (Checkpoint): 
 
-Create a google sheet (only one is needed per team), and then share it. You should get a link similar to this one:
+The checkpoint task is to create a html page that displays the web timeline and then making changes to it. 
 
-<!--- https://docs.google.com/spreadsheets/d/1rITg1dMFxiWvyqS7yiB0EAdHsIMDSy3JKpd4eluPMAM/edit?usp=sharing --->
-https://docs.google.com/spreadsheets/d/13ah9vGCjvwVBv19lz75YDn5uJcxFYcmAtMPqkBk0qkY/edit?usp=sharing
-<!--- https://docs.google.com/spreadsheets/d/1FohWsxPJcjo-gw9xAb4m7kvPQ0YnVBpDaoLBn95FVVc/edit?usp=sharing --->
-You then need to use this in your html.
+Make a copy of [The Web Timeline Template](https://docs.google.com/spreadsheets/d/1g34B-uspTSAfN-POVs5HVc9B1FJA7FwX6mB8CLxTHNU/edit?usp=sharing).
+Once you created your own copy, modify it to add more events to the timeline.
 
 ## Task 3:
 
-If you are keen, and you haven't done this sort of stuff before, you can easily host your page online using github. It means that you have to install git (comes preinstalled if you use a Mac), but this is something you will do anyway one day.
-
-I think this is the fastest free method to push a single static html page online. Let me know if you know something faster. Main reference is at https://pages.github.com/
+If you are keen, and you haven't done this sort of stuff before, you can put your page online using github. 
+I think this is the fastest free method to push a single static html page online (let me know if you know something faster!). Here is the steps that you need to do: 
 
 1. Create a github account (if you don't already have one)
 2. Create a repository called username.github.io (where username is your github username)
-3. Install git, if you don't have it yet
+3. Install git (if you don't have it yet)
 4. `git clone https://github.com/username/username.github.io.git`
 5. Go inside `username.github.io.git` folder and add an `index.html` file
 6. `git add index.html`
 7. `git commit -m "first commit"`
 8. `git push origin master`
 9. go to username.github.io
+
+You can find more information at https://pages.github.com/
 
 ## Extras:
 
