@@ -1,3 +1,5 @@
+http://github.com/sutantyo/comp249
+
 **Checkpoint: contribution to shared timeline**
 
 The workshop this week is mostly an introduction to the unit, and I do not expect you to have done any reading at all. Comp249 is mostly a self-study unit: there is only one 1-hour lecture each week because all the lectures are already on youtube, and to get the most out of these workshops, try to go through the lecture videos before each workshop.
