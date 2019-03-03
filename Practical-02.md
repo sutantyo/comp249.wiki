@@ -4,11 +4,16 @@ https://github.com/sutantyo/comp249/wiki/
 
 ## Task 1
 
-PyCharm and Python: how to create a new project, open python console, open terminal (optional). We will be going through this in class for the first half hour or so. Our main objective is to get hello world working, i.e. write a **module** containing:
+PyCharm and Python: 
+
+* how to create a new project 
+* open python console, 
+
+We will be going through this in class for the first half hour or so. Our main objective is to get hello world working:
 ```
 print("hello world")
 ```
-(Yep, python is boring compared to Java ...). A module is just a file containing Python statements and definitions. You can right click and run the above python program, but I suggest you also try importing. 
+A python source code is called a module. 
 
 ### list, dict, and tuple
 
@@ -80,3 +85,71 @@ For this exercise, you need to read up on:
 or the video at https://www.youtube.com/watch?v=HjfT58pdsMo
 
 Make sure you install the bottle package: go to Preferences -> Project: <projectname> -> Project Interpreter, then add bottle (click on the + button).
+
+## CSS and SASS (optional)
+
+Steve's notes on CSS here: http://pwp.stevecassidy.net/web/intro-css.html
+
+If you are keen, you can read up on what SASS is. It's basically a preprocessor for CSS and it's not too hard to install (well, if you're using a mac anyway). It makes CSS actually fun to code. I will explain in class if anyone's interested.
+
+Here are some links for self-reading:
+
+- https://sass-lang.com/guide
+- https://scotch.io/tutorials/getting-started-with-sass
+
+If I go through it in class, these are the commands that I will use (so probably won't make sense if you're not in class):
+
+- install ruby:
+```
+> \curl -sSL https://get.rvm.io | bash -s stable
+> . /Users/<your username>/.rvm/scripts/rvm
+> rvm install ruby-2.4.1
+```
+
+- install SASS:
+```
+> gem install sass
+```
+
+- go to your css directory, and listens:
+```
+> sass --watch input.scss output.scss
+```
+
+Sample SCSS file:
+
+```
+$font-stack: Helvetica, sans-serif;
+
+$peachpuff  : #ffda89;
+$lavender   : #e6e6fa;
+$white      : #fffff;
+
+
+body{
+  font: 100%, $font-stack;
+  background-color: $white;
+}
+
+h1{
+  font: $font-stack;
+  color: $lavender;
+}
+
+
+nav {
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li { display: inline-block; }
+
+  a {
+    display: block;
+    padding: 6px 12px;
+    text-decoration: none;
+  }
+}
+```
