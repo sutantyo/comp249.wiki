@@ -1,4 +1,4 @@
-https://github.com/sutantyo/comp249_2018_S1/wiki/
+https://github.com/sutantyo/comp249/wiki/
 
 **Checkpoint: complete navigation bar layout using CSS**
 
