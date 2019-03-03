@@ -1,6 +1,6 @@
 https://github.com/sutantyo/comp249_2018_S1/wiki/
 
-**Checkpoint: body mass index and friends_message python functions**
+**Checkpoint: complete navigation bar layout**
 
 ## Task 1
 
