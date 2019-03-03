@@ -86,18 +86,16 @@ or the video at https://www.youtube.com/watch?v=HjfT58pdsMo
 
 Make sure you install the bottle package: go to Preferences -> Project: <projectname> -> Project Interpreter, then add bottle (click on the + button).
 
-## CSS and SASS (optional)
+## CSS and SASS
 
 Steve's notes on CSS here: http://pwp.stevecassidy.net/web/intro-css.html
 
-If you are keen, you can read up on what SASS is. It's basically a preprocessor for CSS and it's not too hard to install (well, if you're using a mac anyway). It makes CSS actually fun to code. I will explain in class if anyone's interested.
-
-Here are some links for self-reading:
+SASS is not a part of Comp249, but I thought I'd mention it in case you have never heard of it. I will discuss this in class if there is time, but here are some links for self-reading:
 
 - https://sass-lang.com/guide
 - https://scotch.io/tutorials/getting-started-with-sass
 
-If I go through it in class, these are the commands that I will use (so probably won't make sense if you're not in class):
+The following are the commands that I will use in class:
 
 - install ruby:
 ```
