@@ -1,5 +1,10 @@
 **Checkpoint: complete practice.py and make sure you pass all the doctests**
 
+What I think you should know by the end of this week:
+1. how to write python functions
+2. how to set up a bottle webserver and serve static files
+3. understand get and post request
+
 ## Discussion
 
 In groups of two or three, share your thoughts on what the right thing to do is with web content. Is it OK to use someone else's images in your web design? What if it's just for a COMP249 assignment? What about copying the design of another website - using their HTML structure and CSS stylesheet as a starting point for your design? How would you feel if someone else copied your design? 
