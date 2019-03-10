@@ -1,6 +1,4 @@
-**checkpoint: complete the html page containing the nav bar (with some css)**
-
-For this checkpoint, I recommend that you have a webserver running and serve the static html (e.g. your assignment 1) from it.
+**Checkpoint: complete practice.py and make sure you pass all the doctests**
 
 ## Discussion
 
@@ -69,3 +67,6 @@ def stylesheets(filename):
     return static_file(filename,root='assets/css/')
 ```
 
+## Live HTTP Headers
+
+For the HTTP requests exercise, you can install the Live HTTP Headers extension for Firefox/Chrome. This extension will show you every http requests that your browser makes.
