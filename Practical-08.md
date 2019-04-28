@@ -24,6 +24,7 @@
 
 * You can use codepen (https://codepen.io/) if you like
 * A (hopefully) working [index.js](https://gist.github.com/sutantyo/7cd7777378e29c51d0f3d8e2bdcc20bd) from the lecture notes
+* If you want my [main.py](https://gist.github.com/sutantyo/4e596d296cea3ab324f08d1d5e17f261) ...
 * I think the 2nd part (change background colour) is easier, so you may want to do that one first. To change the background colour, you can use the [`css()`](http://api.jquery.com/css/) function
     ```
     $('body').css('background-color',value)
