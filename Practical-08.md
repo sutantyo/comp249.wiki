@@ -1,11 +1,11 @@
 ## Javascript 
 
 * remember the anonymous function pattern that you should be using:
-```
-(function() {
-    // your code here
-})()
-```
+    ```
+    (function() {
+        // your code here
+    })()
+    ```
 * load the scripts at the end of the html
 
 ## Why JQuery?
