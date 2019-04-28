@@ -19,3 +19,11 @@
 
 * You can use codepen (https://codepen.io/) if you like
 * A (hopefully) working [index.js](https://gist.github.com/sutantyo/7cd7777378e29c51d0f3d8e2bdcc20bd) from the lecture notes
+* I think the 2nd part (change background colour) is easier, so you may want to do that one first. You can use 
+    ```
+    $('body').css('background-color',value)
+    ```
+* You can create a JQuery html object like so:
+    ```
+    var toAdd = $('<li>' + thing + '</li>');
+    ```
