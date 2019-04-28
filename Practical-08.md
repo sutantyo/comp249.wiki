@@ -28,6 +28,9 @@
     ```
     $('body').css('background-color',value)
     ```
+* For the first part, you basically need to create an `li` item that has a click listener (i.e. what happens
+when user clicks on it). The JQuery function for this is [`click()`](https://api.jquery.com/click/), although
+you can also use [`on()`](http://api.jquery.com/on/)
 * You can create a JQuery html object like so:
     ```
     var toAdd = $('<li>' + thing + '</li>');
