@@ -8,6 +8,11 @@
     ```
 * make sure you load scripts at the end of the html (why?)
 * the [test.js](https://gist.github.com/sutantyo/077f8cce427272c9affd33b97a528ae0) function I showed in class
+* be careful of javascript quirks:
+    * not sure if Steve mentioned this: you can modify objects
+    * don't forget to use var, otherwise you will make that variable a global var 
+    * remember that javascript is asynchronous 
+    * use `===` and `!==`
 
 ## JQuery
 
