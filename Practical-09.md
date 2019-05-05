@@ -7,7 +7,7 @@
     })()
     ```
 * if the above code ensures that the variables in your javascript file do not pollute the namespace, then what do we actually do if we want to make the variables visible?
-    * 
+* *trivia*: `$(window)` vs `window` 
 
 ## Checkpoint
 
