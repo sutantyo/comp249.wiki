@@ -22,7 +22,7 @@
     * What is __proto__ 
 
 The code I am going to show (if you want to try yourself):
-```
+```javascript
 function Student(first,last){
     this.firstName = first
     this.lastName = last
