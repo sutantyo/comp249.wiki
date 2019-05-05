@@ -7,9 +7,29 @@
     })()
     ```
 * if the above code ensures that the variables in your javascript file do not pollute the namespace, then what do we actually do if we want to make the variables visible?
-* **trivia**: `$(window)` vs `window` 
+* what is the difference between `$(window)` vs `window`? 
+* which one runs first, `index.js` or `model.js`?
+* what is `window.app`?  
+* what is `window.app.model`?
+* how does `$(window).on('dataChanged', function(){...})` work?
+* understand `getData()` function, particularly `self = this`
+* understand how swapi works:
+    * `https://swapi.co/api/films/`
+    * `https://swapi.co/api/films/4`
+    * `https://swapi.co/api/people/1/`
+    * `https://swapi.co/api/vehicles/14/`
+
 
 ## Checkpoint
+
+The checkpoint is probably going to be the hardest thing you will need to do in 249 so far. 
+
+There are two major features you need to implement, which actually breaks down to three tasks.
+
+1. Modify `index.js` to add information about the 
+
+
+
 
 ## Advanced Javascript
 
