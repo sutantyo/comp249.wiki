@@ -18,18 +18,18 @@
     * `https://swapi.co/api/films/4`
     * `https://swapi.co/api/people/1/`
     * `https://swapi.co/api/vehicles/14/`
+* understand how `$.get` works (you can alternatively use `$.ajax`)
+* understand how you send the `dataChanged` event
 
 
 ## Checkpoint
 
 The checkpoint is probably going to be the hardest thing you will need to do in 249 so far. 
+There are two major features you need to implement, which breaks down to three tasks.
 
-There are two major features you need to implement, which actually breaks down to three tasks.
+The first feature to add information about the release date and director. It is SIGNIFICANTLY easier than the second feature, so you should try to do this as fast as you can (just continue the code in index.js)
 
-1. Modify `index.js` to add information about the 
-
-
-
+The second feature requires you to add a function in `model.js`, and then modifying `index.js` to add a button that calls the function you added. Follow the instructions in the workshop notes. 
 
 ## Advanced Javascript
 
