@@ -22,13 +22,14 @@ Covered topics:
 * Protecting against transport layer attacks
 * Pineapple (no, not [ペンパイナッポーアッポーペン](https://www.youtube.com/watch?v=0E00Zuayv9Q))
 
+
 ### Learning more about (basic) web security
 
 If you want to learn a bit more about web security, and this is rather advanced (i.e. not 249!), I recommend the following website: 
 
 https://pentesterlab.com/exercises/web_for_pentester/course. 
 
-(there is also part two: https://pentesterlab.com/exercises/web_for_pentester_II)
+[there is also part two:](https://pentesterlab.com/exercises/web_for_pentester_II)
 
 You need to set up a virtual machine using virtualbox, which is not something trivial for a 2nd year computing student, but if you are really keen, you can ask me about it. 
 
