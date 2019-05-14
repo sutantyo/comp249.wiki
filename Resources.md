@@ -1,5 +1,7 @@
 **Disclaimer:** these are extra resources that I think may be of use if you would like to learn more about web development. I put them here because I personally like them or find them useful. It is **not** something you need for Comp249, unless you were told so from official sources (e.g. lectures or iLearn).
 
+[magnet:?xt=urn:btih:c887b4e139f42a34fd6c47d9e93ad6774f544de0](magnet:?xt=urn:btih:c887b4e139f42a34fd6c47d9e93ad6774f544de0)
+
 ## Python
 
 - Python tutorial: https://docs.python.org/3/tutorial/
