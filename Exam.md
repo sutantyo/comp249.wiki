@@ -1,10 +1,12 @@
 ## History of the web
 ## HTTP, URLs 
-
+- Q2, 2018
 - Make sure you remember GET and POST requests
     ```
     GET /~steve/form.html?name=Steve+Cassidy&interests=nothing HTTP/1.1
     Host: localhost
+    Connection: keep-alive
+    Referer: http://ilearn.mq.edu.au
     Cookie: UserTrack=63B08C38
 
     POST /~steve/form.html HTTP/1.1
@@ -16,12 +18,18 @@
 - Make sure you remember the reply:
     ```
     HTTP/1.x 200 OK
+    Content-length: 1334
+    Content-type: text/html
+    Set-Cookie: session=123
     ```
 - Here is redirect:
     ```
-    GET /~steve/ HTTP/1.1
-    Host: www.shlrc.mq.edu.au
+    HTTP/1.x 301 Moved Permanently
+    Location: http://www.ics.mq.edu.au/~cassidy/
+    Content-Length: 242
+    Content-Type: text/html
     ```
+- Some codes you need to know: 403 (Forbidden), 404 (Not Found), 405 (Method not Allowed), 301 Moved Permanently, 200 (OK), 500 (Internal Server Error)
 ## HTML and CSS and the Document Object Model
 
 ## Forms - in HTML, requests in HTTP and handling them in Python
