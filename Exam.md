@@ -48,7 +48,8 @@
 ## Architectures - Model View Controller
 
 - How would you structure your application in an MVC pattern (e.g. with Assignment 3):
-    - index.html as the template using handlebar (put all html here and use handlebar)
+    - index.html as the template using handlebar (the template is still in the html)
+         - Think about the designer who has to provide CSS for your html; if the html was dynamically generated inside script.js, then the designer would need to look at your javascript as well. Using handlebars, the template for the dynamically generated component is still shown in the html file
     - model.js as the model (everything to do with data)
     - script.js as the controller that controls the interaction
 - How about for Assignment 2 (just using python) - Q4, 2018:
