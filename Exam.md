@@ -109,6 +109,7 @@
     - the norm these days
 - See Javascript topic
 - See notes on usability
+- Q11, 2018: use CSS media queries
 
 ## Deploying a web application
 - See notes on deployment 
