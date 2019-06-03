@@ -114,6 +114,12 @@
 
 ## Deploying a web application
 - See notes on deployment 
+- Apache, Nginx (see notes)
+- User management (see password management below)
+- Options:
+    - use your own computer
+    - use a shared hosting service (i.e. hire a server, AWS EC2) - have control of the server
+    - use PaaS (Platform as a Service) like Google AppEngine, Amazon Elastic Beanstalk - can only upload app
 
 ## Security and privacy + Cookies
 - XSS (HTML sanitising) (Q9, 2018)
