@@ -39,12 +39,34 @@
 - Remember the anonymous function wrapper that we used and why:
   ```  
   (function() {
-      // your code here
+      // privateData scope is within this anon function
       var privateData;
-      window.app.publicdata = privateData;
+      // everyone can access window.publicdata
+      window.publicdata = privateData;
   })()
   ```
+- How to write listeners
+  ``` 
+  $(".element").click( function(event){
+     event.preventDefault();
+     $.post( 
+       { url: 'http://example.org',
+         success: function(){ ... },
+       }
+     );
+  })
+  ```
+- Windows events (`on` listener)
+- How to do object-oriented Javascript
+  ```
+  function Model(){
+     this.data = [];
+  }
 
+  Model.prototype.getData = function(){ ... }
+  // export it
+  window.Model = Model;
+  ```
 
 ## JSON and XML data formats, web APIs
 ## Ajax and front-end Javascript style web applications
