@@ -1,6 +1,7 @@
 ## History of the web
+- Q3, 2018: Web 2.0
 ## HTTP, URLs 
-- Q2, 2018
+- Q1-Q2, 2018
 - Make sure you remember GET and POST requests
     ```
     GET /~steve/form.html?name=Steve+Cassidy&interests=nothing HTTP/1.1
@@ -37,6 +38,12 @@
   - `li a.pick` (all li elements that has an a sub-element with class .pick)
 
 ## Forms - in HTML, requests in HTTP and handling them in Python
+- See Assignment 2
+- ```
+    <form action='/cart' method='POST>
+        ....
+    </form>
+  ```
 ## Architectures - Model View Controller
 
 - How would you structure your application in an MVC pattern (e.g. with Assignment 3):
@@ -49,7 +56,7 @@
     - main.py as the controller
 
 ## Javascript
-- Remember the anonymous function wrapper that we used and why:
+- Q6, 2018: remember the anonymous function wrapper that we used and why:
   ```  
   (function() {
       // privateData scope is within this anon function
