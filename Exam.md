@@ -82,14 +82,27 @@
   ```
 
 ## JSON and XML data formats, web APIs
-## Ajax and front-end Javascript style web applications
+- Q12, 2018 - how would you structure your data
+- ```
+    { name: 'thomas', data: {id: 1, callsign: 'ace'} }
+  ```
+- ```
+    <name> thomas </name>
+    <data>
+        <id> 1 </id>
+        <callsign> ace </callsign>
+    </data>
+  ```
+## Ajax and front-end Javascript style web applications + Mobile design and responsive page layouts
+- Q7, 2018 See Javascript
+
 ## Deploying a web application
-## Mobile design and responsive page layouts
+- See notes
 
 ## Security and privacy + Cookies
-- XSS (HTML sanitising)
-- Password management 
-- Cookies and tracking
+- XSS (HTML sanitising) (Q9, 2018)
+- Password management (Q10, 2018)
+- Cookies and tracking (Q8, 2018)
 
 
 ## Other topics:
