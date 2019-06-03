@@ -1,5 +1,6 @@
 ## History of the web
 - Q3, 2018: Web 2.0
+
 ## HTTP, URLs 
 - Q1-Q2, 2018
 - Make sure you remember GET and POST requests
@@ -101,16 +102,17 @@
     </data>
   ```
 ## Ajax and front-end Javascript style web applications + Mobile design and responsive page layouts
-- Q7, 2018 See Javascript
+- Q7, 2018 
+- See Javascript topic
+- See notes on usability
 
 ## Deploying a web application
-- See notes
+- See notes on deployment 
 
 ## Security and privacy + Cookies
 - XSS (HTML sanitising) (Q9, 2018)
-- Password management (Q10, 2018)
+- Password management (Q10, 2018), third-party authentication (Google, Facebook logins)
 - Cookies and tracking (Q8, 2018)
-
 
 ## Other topics:
 
