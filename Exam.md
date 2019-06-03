@@ -102,7 +102,11 @@
     </data>
   ```
 ## Ajax and front-end Javascript style web applications + Mobile design and responsive page layouts
-- Q7, 2018 
+- Q7, 2018: Advantages of front-end architecture
+    - better user experience (less waiting than having to reload web page)
+    - simpler back-end (generic JSON data store)
+    - easier to use multiple back-end service (separation of concern)
+    - the norm these days
 - See Javascript topic
 - See notes on usability
 
@@ -111,6 +115,8 @@
 
 ## Security and privacy + Cookies
 - XSS (HTML sanitising) (Q9, 2018)
+    - to protect against XSS: use Markdown, white-listing, black-listing (filtering)
+    - attacks with XSS: capture cookies, password capture, make purchases, requests to other sites
 - Password management (Q10, 2018), third-party authentication (Google, Facebook logins)
 - Cookies and tracking (Q8, 2018)
 
