@@ -3,7 +3,7 @@
 
 - Make sure you remember GET and POST requests
     ```
-    GET /~steve/form.html?name=Steve+Cassidy&interests=nothing
+    GET /~steve/form.html?name=Steve+Cassidy&interests=nothing HTTP/1.1
     Host: localhost
     Cookie: UserTrack=63B08C38
 
