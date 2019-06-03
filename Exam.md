@@ -36,6 +36,14 @@
 ## Architectures - Model View Controller
 
 ## Javascript
+- Remember the anonymous function wrapper that we used and why:
+  ```  
+  (function() {
+      // your code here
+      var privateData;
+      window.app.publicdata = privateData;
+  })()
+  ```
 
 
 ## JSON and XML data formats, web APIs
