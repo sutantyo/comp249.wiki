@@ -3,9 +3,25 @@
 
 - Make sure you remember GET and POST requests
     ```
-    Test
-    ```
+    GET /~steve/form.html?name=Steve+Cassidy&interests=nothing
+    Host: localhost
+    Cookie: UserTrack=63B08C38
 
+    POST /~steve/form.html HTTP/1.1
+    Host: localhost
+    Cookie: UserTrack=63B08C38
+
+    name=Steve+Cassidy&interests=nothing
+    ```
+- Make sure you remember the reply:
+    ```
+    HTTP/1.x 200 OK
+    ```
+- Here is redirect:
+    ```
+    GET /~steve/ HTTP/1.1
+    Host: www.shlrc.mq.edu.au
+    ```
 ## HTML and CSS and the Document Object Model
 
 ## Forms - in HTML, requests in HTTP and handling them in Python
