@@ -38,7 +38,7 @@ Disclaimer: these are notes compiled during Week 13 Comp249 classes, and I have 
 - Understand how to write a DOM tree (Q5, 2018). Don't forget 'text'!
 - CSS selectors:
   - #id-selector, .class-selector, element-selector (h1, a, li, etc)
-  - `li a.pick` (all li elements that has an a sub-element with class .pick)
+  - `li a.pick` - all a elements with class .pick inside an li element
 
 ## Forms - in HTML, requests in HTTP and handling them in Python
 - See Assignment 2
