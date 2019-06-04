@@ -58,6 +58,7 @@
     - main.py as the controller
 
 ## Javascript
+- 
 - Q6, 2018: remember the anonymous function wrapper that we used and why:
   ```  
   (function() {
@@ -102,15 +103,20 @@
         <callsign> ace </callsign>
     </data>
   ```
-## Ajax and front-end Javascript style web applications + Mobile design and responsive page layouts
+## Ajax and front-end Javascript style web applications 
 - Q7, 2018: Advantages of front-end architecture
     - better user experience (less waiting than having to reload web page)
     - simpler back-end (generic JSON data store)
     - easier to use multiple back-end service (separation of concern)
     - the norm these days
 - See Javascript topic
+
+## Mobile design and responsive page layouts
 - See notes on usability
-- Q11, 2018: use CSS media queries
+- See notes on [Mobile Web Development](http://pwp.stevecassidy.net/advanced/mobileweb.html)
+    - separate mobile website, graceful degradation/progressive enhancement
+    - responsive design (Q11, 2018, use CSS media queries - browser detection)
+    - mobile device capability (lower screen resolution, touch-based interaction)
 
 ## Deploying a web application
 - See notes on deployment 
