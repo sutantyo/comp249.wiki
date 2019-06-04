@@ -1,3 +1,5 @@
+Disclaimer: these are notes compiled during Week 13 Comp249 classes, and I have no idea whether or not these topics will be in the exam. 
+
 ## History of the web
 - Q3, 2018: Web 2.0
 
@@ -119,13 +121,18 @@
     - mobile device capability (lower screen resolution, touch-based interaction)
 
 ## Deploying a web application
-- See notes on deployment 
-- Apache, Nginx (see notes)
+- See notes on [Deploying Web Applications](http://pwp.stevecassidy.net/advanced/deployment.html)
+- Apache, Nginx (not sure you need to know about Async Web Server, FastCGI, WSGI)
+- Content Delivery Networks
+- Database choice (SQL vs NoSQL)
+    - Difference: imagine storing data about students and the subjects they're doing using SQL (use three tables: students, subjects, and enrollments to store the student-subject relations) vs using
+NoSQL (JSON, each student has an array of subjects) 
 - User management (see password management below)
-- Options:
+- Deployment options:
     - use your own computer
     - use a shared hosting service (i.e. hire a server, AWS EC2) - have control of the server
     - use PaaS (Platform as a Service) like Google AppEngine, Amazon Elastic Beanstalk - can only upload app
+- Not sure about [Deploying Python App](http://pwp.stevecassidy.net/advanced/virtualserver.html), but might be worth reading about port forwarding
 
 ## Security and privacy + Cookies
 - XSS (HTML sanitising) (Q9, 2018)
