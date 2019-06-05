@@ -47,6 +47,8 @@ Disclaimer: these are notes compiled during Week 13 Comp249 classes, and I have 
         ....
     </form>
   ```
+- For GET requests: `request.query`, and for POST requests: `requests.forms`
+
 ## Architectures - Model View Controller
 
 - How would you structure your application in an MVC pattern (e.g. with Assignment 3):
