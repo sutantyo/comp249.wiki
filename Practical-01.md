@@ -72,6 +72,12 @@ You can find more information at https://pages.github.com/
 3. HTML5 course on Lynda: https://www.lynda.com/HTML-tutorials/Welcome/182177/370804-4.html
 4. https://hackernoon.com/how-it-feels-to-learn-javascript-in-2016-d3a717dd577f
 
+## Cool websites (good and bad):
+
+1. https://pudding.cool/2017/03/music-history/index.html
+2. http://www.kosygina21.ru/
+3. https://a-0.design/
+
 ## Resources:
 
 For webpage design: 
